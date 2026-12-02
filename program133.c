@@ -1,0 +1,43 @@
+//input : 5
+/*output :  a   b   c   d
+            e   f   g   h
+            i   j   k   l
+            m   n   o   p
+*/
+
+#include<stdio.h>
+
+void Display(int iRow , int iCol)
+{
+    
+    int i = 0 , j = 0;
+    char ch = 'a';
+
+    for(i = 1; i<=iRow; i++)       
+    {
+        for(j = 1 ; j <= iCol ; j++)
+        {
+            printf("%c\t",ch);
+            ch++;               // take ch in inner loop
+        }
+        printf("\n");
+     
+    }
+}
+
+
+int main()
+{
+    int iValue1 = 0 , iValue2 = 0;
+
+    printf("Enter number of rows : \n");
+    scanf("%d",&iValue1);
+
+    
+    printf("Enter number of column : \n");
+    scanf("%d",&iValue2);
+
+    Display(iValue1, iValue2);
+
+    return 0;
+}
