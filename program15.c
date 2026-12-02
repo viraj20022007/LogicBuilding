@@ -1,0 +1,33 @@
+/*
+    START
+        accept the percentage from user
+        if perecntage are less than 40 then display FAIL
+        and if it is greater than or equal to 40 then display PASS
+    STOP
+*/
+
+#include<stdio.h>
+
+void displaResult(float fpercentage)
+{
+    if(fpercentage >=40.00f)
+    {
+        printf("you are pass\n");
+    }
+    else
+    {
+        printf("you are fail\n");
+    }
+}
+
+int main()
+{
+    float fValue = 0.0f;
+
+    printf("enter the percentage : \n")
+    scanf("%f",&fValue);
+
+    displaResult(fValue);
+
+    return 0;
+}

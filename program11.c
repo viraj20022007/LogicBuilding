@@ -1,0 +1,17 @@
+#include<Stdio.h>
+
+int main()
+{ 
+    float fRadius = 0.0f;
+    float fArea = 0.0f;
+
+    printf("enter the radius of circle\n");
+    scanf("%f",&fRadius);
+
+    fArea = 3.14 * fRadius * fRadius;
+
+    printf("area of circle is : %f\n",fArea);
+
+    return 0;
+ 
+}
