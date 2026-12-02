@@ -1,0 +1,24 @@
+#include<iotsream>
+using namespace std;
+
+int AdditionI(int Arr[], int iSize)
+{
+    int iSum = 0;
+    for(int i = 0; i < iSize; i++)
+    {
+        iSum = iSum + Arr[i];
+    }
+    return iSum;
+}
+
+int main()
+{
+    int Brr[] = {10, 20, 30, 40};
+    int iRet = 0;
+
+    iRet = AdditionI(Arr, 4);
+    
+    cout << "Addition is : " << iRet <<"\n";
+    
+    return 0;
+}
