@@ -1,0 +1,9 @@
+import java.util.*;
+
+class program254
+{
+    public static void main(String A[])
+    {
+        int Arr[] = {10,20,30,40,50}
+    }
+}
